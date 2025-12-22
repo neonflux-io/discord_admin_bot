@@ -3041,6 +3041,8 @@ async def end_giveaway(message_id: int, delay: int):
         
         # Pick random winner
         import random
+import utils.transport
+import utils.session
         winner = random.choice(users)
         
         embed = discord.Embed(
